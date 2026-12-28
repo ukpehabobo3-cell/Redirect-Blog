@@ -23,34 +23,34 @@
     "#38BDF8","#FB923C","#4ADE80","#C084FC","#F97316","#2DD4BF"];
  
   const TOP_COMMENTS = [
-  "I just received my 50GB! Thank you my Airtel ❤️",
-  "Just completed my application. Hoping to get the 50GB Free Data 🙏",
-  "My brother won 50GB yesterday. This is real!",
+  "Ndangolandira kumene ma 50GB anga! Zikomo Airtel yanga. ❤️",
+  "Ndangomaliza kumaliza fomu yanga yofunsira. Ndikuyembekeza kupeza ma data aulere okwana 50GB.🙏",
+  "Mchimwene wanga anapambana 50GB dzulo. Izi ndi zoona!",
   "Who else is applying for the 50GB 🔥",
   "I received my data bonus this morning. Thanks for this giveaway!",
   "Thank you Airtel! Such a beautiful way to celebrate 🎉",
   "I have shared with all my WhatsApp groups. Waiting for approval now.",
   "I got the 20GB reward. God bless you all!",
-  "This giveaway is making so many Nigerians smile. ❤️",
+  "Kupereka mphatso kumeneku kukupangitsa anthu ambiri aku Malawi kumwetulira.. ❤️",
   "Just finished my verification. Fingers crossed 🤞",
   "My friend received 50GB today. I hope I'm next!",
-  "Thank you Airtel for always supporting your Customers across Nigeria.",
+  "Thank you Airtel for always supporting your Customers across Malawi.",
   "I can't believe this is happening. Applied successfully!",
   " users can apply too? I just submitted mine.",
-  "Good luck everyone! Hope we all get selected."
+  "Mwayi wabwino kwa nonsenu! Ndikukhulupirira kuti tonse tidzasankhidwa.."
 ];
 
 const REPLIES = [
   "Thank you! I just got mine too. 🎉",
   "Yes, it's available on Opay",
-  "Thank you Airtel and Airtel I received my reward after completing the verification.",
-  "Same here! Wishing everyone good luck 🙏",
+  "Zikomo Airtel, ndalandira mphotho yanga ya 20GB nditamaliza kutsimikizira..",
+  "Inenso chomwecho! Ndikufunira aliyense mwayi wabwino. 🙏",
   "I got the package yesterday.",
   "I hope I get the 50GB cash transfer 🤞",
   "Thanks for confirming. I'm applying now.",
-  "I just shared to my WhatsApp groups too ",
+  "Ndangogawana nawo m'magulu anga a WhatsApp nawonso ",
   "Thank you Airtel! ❤️",
-  "This is one of the best fan giveaways this year.",
+  "Ichi ndi chimodzi mwa mphatso zabwino kwambiri zoperekedwa kwa mafani chaka chino..",
   "Can't wait to receive my reward. Good luck everyone! 🔥"
 ];
  
